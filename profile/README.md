@@ -35,7 +35,7 @@ You can browse the documentation without installing anything. To suggest an impr
 
 ## Current status
 
-Rural Scan is under development, and this organization is being established. **Method** contains a draft baseline; **Evidence** is a workflow scaffold. Active evidence registration and review remain in [CIAT/nbs_ruralscan](https://github.com/CIAT/nbs_ruralscan) until migration is complete. **Runtime** currently supports a limited agroforestry first pass; see its README for scope and limitations.
+Rural Scan is under development. **Method** holds the methodology and data model. **Evidence** holds the source and evidence registers, and evidence registration and review now happen there. The earlier working repository, [CIAT/nbs_ruralscan](https://github.com/CIAT/nbs_ruralscan), is archived and kept as a read-only record. **Runtime** currently supports a limited agroforestry first pass; see its README for scope and limitations.
 
 ---
 
